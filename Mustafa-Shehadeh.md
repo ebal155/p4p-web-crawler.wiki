@@ -13,3 +13,7 @@ Got a rudimentary webcrawler working to scrape data of the frontpage of the movi
 ### Thursday, 9th April 2015
 
 Improved the webcrawler to scrape data of more subforums but ran into problems with the music subforum as it has a different format to the other subforums, need to rework how my crawler not pulls data off the pages. 
+
+## Saturday, 11 April 2015
+
+Fixed output problem with the data being in arrays. Also did code clean up in warezbb spider. 
