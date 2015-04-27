@@ -16,3 +16,7 @@ Made another test crawler that parses all the relevant information from a random
 ### Friday, 10th April 2015
 
 Modified crawler to scrape data from multiple pages of list of movies
+
+### Monday, 27th April 2015
+
+Added some more fields to scrape in crawler
