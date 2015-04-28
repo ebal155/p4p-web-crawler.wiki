@@ -24,7 +24,9 @@
 
 "author_reputation": "21.57K", 
 
-"likes": "+8", "replies": "6", 
+"likes": "+8", 
+
+"replies": "6", 
 
 "detected_quality": "Cam", 
 
