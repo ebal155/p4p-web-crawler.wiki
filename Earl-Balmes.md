@@ -20,3 +20,7 @@ Modified crawler to scrape data from multiple pages of list of movies
 ### Monday, 27th April 2015
 
 Added some more fields to scrape in crawler
+
+### Tuesday, 28th April 2015
+
+Handled some exceptions during the scraping
