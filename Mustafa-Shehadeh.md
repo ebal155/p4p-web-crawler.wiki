@@ -32,3 +32,6 @@ There is no simple way to fix this other than increasing the download delay but 
 
 The solution I picked was to create two crawlers, one crawler to collect all the thread links and then one crawler to visit those links. This solution meant that we could run the crawler in separate parts but still keep the data consistent. I have created the crawler to collect the thread links and will be creating the crawler to visit those links soon. The crawler that collects thread links collected 135146 links but this was with duplicates, removing them brought the count down to 134590.
 
+## Sunday, 12 July 2015
+
+Movie data is almost complete. Expected to finish in a couple of days. It is taking longer than expected due to warezbb banning my crawler more often. A fix to this issue was to decrease the block size. As well as share the load. Next goal is to collect Software links. This is expected to only take a week then onto analyzing. 
